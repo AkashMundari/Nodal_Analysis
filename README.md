@@ -25,10 +25,10 @@ TPR: Calculated using empirical pressure drop formulas accounting for tubing ID,
 
 Author:
 
-Vishakha Khatri
+Akash Mundari
 
 Petroleum Engineering Student
 
 IIT (ISM) Dhanbad
 
-khatrivishakha1185@gmail.com
+akashmundari71@gmail.com
